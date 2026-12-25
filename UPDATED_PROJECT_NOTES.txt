@@ -1,0 +1,14 @@
+SpendWise update
+
+Changes included:
+- Added a public landing page at / with Home, Features, About, Login, and Get Started navigation.
+- Moved the authenticated dashboard to /dashboard.
+- Kept /login and /register as guest-only routes; authenticated users are redirected to /dashboard.
+- Updated successful login/registration navigation to /dashboard.
+- Existing dashboard, transaction, insights, and authentication components were retained.
+
+Important:
+- This ZIP intentionally excludes .git, .env files, node_modules, and build output.
+- Keep your existing local .git directory and your private backend/.env file when applying these changes.
+- Install dependencies with npm install in frontend and backend before running.
+- Frontend build could not be completed in this environment because dependency installation timed out; run `npm install` then `npm run build` locally before pushing/deploying.
