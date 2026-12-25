@@ -1,4 +1,4 @@
-# SpendWise — MERN Expense Tracker
+# SpendWise — Expense Tracker
 
 A full-stack personal finance tracker built with MongoDB, Express, React and Node.js.
 
