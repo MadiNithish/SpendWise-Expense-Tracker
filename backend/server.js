@@ -14,10 +14,9 @@ dotenv.config();
 const app = express();
 
 // Allow local and deployed frontend origins
-const allowedOrigins = [
-  'http://localhost:5173',
-  process.env.CLIENT_URL
-].filter(Boolean);
+const allowedOrigins = (process.env.CLIENT_URL || 'http://localhost:5173')
+  .split(',')
+  .map(origin => origin.trim());
 
 app.use(cors({
   origin: allowedOrigins
