@@ -1,5 +1,7 @@
 # SpendWise — Expense Tracker
 
+🌐 **Live Demo:** [SpendWise – Expense Tracker](https://spendwise-tracker-madi.netlify.app/)
+
 A full-stack personal finance tracker built with MongoDB, Express, React and Node.js.
 
 ## Features
