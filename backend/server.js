@@ -24,6 +24,15 @@ app.use(cors({
 
 app.use(express.json());
 
+// Root route
+app.get('/', (_req, res) => {
+  res.status(200).json({
+    status: 'success',
+    message: 'Welcome to SpendWise API!',
+    health: '/api/health'
+  });
+});
+
 app.get('/api/health', (_req, res) =>
   res.json({ status: 'ok', message: 'SpendWise API is running' })
 );
