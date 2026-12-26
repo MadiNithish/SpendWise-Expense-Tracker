@@ -1,4 +1,3 @@
-
 import dns from 'dns';
 import express from 'express';
 import mongoose from 'mongoose';
@@ -14,7 +13,16 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173' }));
+// Allow local and deployed frontend origins
+const allowedOrigins = [
+  'http://localhost:5173',
+  process.env.CLIENT_URL
+].filter(Boolean);
+
+app.use(cors({
+  origin: allowedOrigins
+}));
+
 app.use(express.json());
 
 app.get('/api/health', (_req, res) =>
